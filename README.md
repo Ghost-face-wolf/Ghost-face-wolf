@@ -1,4 +1,4 @@
-# Hello, I'm [Your Name]
+# Hello, I'm Vishal Dogra
 
 <a href="https://www.linkedin.com/in/vishal-dogra-b85183392/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ghost-face-wolf"><img src="https://img.shields.io/badge/-GitHub-181717?&style=for-the-badge&logo=github&logoColor=white" /></a>
