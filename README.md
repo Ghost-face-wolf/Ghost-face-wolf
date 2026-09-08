@@ -3,13 +3,8 @@
 <a href="https://www.linkedin.com/in/vishal-dogra-b85183392/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Ghost-face-wolf"><img src="https://img.shields.io/badge/-GitHub-181717?&style=for-the-badge&logo=github&logoColor=white" /></a>
 
-I'm a cybersecurity enthusiast with a strong foundation in security monitoring, intrusion detection, and vulnerability assessment. I hold a **Cisco Cybersecurity Certification** and have built multiple hands‑on security labs, including a full SOC environment, a network‑based IDS, and a host‑based monitoring system. I'm now eager to apply these skills to open‑source security projects as part of **Google Summer of Code 2026**.
+I'm a cybersecurity enthusiast with a strong foundation in security monitoring, intrusion detection, and vulnerability assessment. I hold a **Cisco Cybersecurity Certification** and have built multiple hands‑on security labs, including a full SOC environment, a network‑based IDS, and a host‑based monitoring system. .
 
----
-
-## GSoC 2026 Goal
-
-I aim to contribute to open‑source security tools such as **Wazuh**, **Snort**, **OSSEC**, or **TheHive**. My experience building and extending these tools in my own labs has given me a solid understanding of their architecture and use cases. I'm excited to collaborate with mentors, write production‑ready code, and help improve the security ecosystem.
 
 ---
 
@@ -32,8 +27,6 @@ I aim to contribute to open‑source security tools such as **Wazuh**, **Snort**
 - ✍️ **Wazuh**: Tested and documented custom rule deployment (pull request pending)
 - 🛠️ **Snort**: Submitted a bug report for a rule parsing edge case
 - 📝 **OSSEC**: Started a draft for a new file integrity monitoring guide
-
-*(Replace the above with your actual contributions, or remove this section if you haven't started yet. You can also list any contributions to open source projects you've made.)*
 
 ---
 
@@ -117,6 +110,6 @@ Performed a full vulnerability assessment on Metasploitable 2. Exploited the vsf
 - 💼 [LinkedIn](https://www.linkedin.com/in/vishal-dogra-b85183392/)
 - 📧 [Email](mailto:dogravishal67@gmail.com)
 
-I'm actively looking for open‑source projects to contribute to and am excited about GSoC 2026. If you're a mentor or just want to discuss security tooling, feel free to reach out!
+I'm actively looking for open‑source projects to contribute to . If you're a mentor or just want to discuss security tooling, feel free to reach out!
 
 ⭐ *Thanks for visiting!*
