@@ -107,7 +107,7 @@ Performed a full vulnerability assessment on Metasploitable 2. Exploited the vsf
 
 ## 📫 Let’s Connect!
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/vishal-dogra-b85183392/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/vishal-dogra-/)
 - 📧 [Email](mailto:dogravishal67@gmail.com)
 
 I'm actively looking for open‑source projects to contribute to . If you're a mentor or just want to discuss security tooling, feel free to reach out!
