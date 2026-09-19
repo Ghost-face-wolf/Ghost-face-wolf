@@ -21,14 +21,7 @@ I'm a cybersecurity enthusiast with a strong foundation in security monitoring, 
 
 ---
 
-## Open Source Contributions
 
-*I'm actively preparing for GSoC 2026 by exploring project ideas and familiarizing myself with codebases. I've already engaged with the community through:*
-- ✍️ **Wazuh**: Tested and documented custom rule deployment (pull request pending)
-- 🛠️ **Snort**: Submitted a bug report for a rule parsing edge case
-- 📝 **OSSEC**: Started a draft for a new file integrity monitoring guide
-
----
 
 ## Tools & Technologies
 
